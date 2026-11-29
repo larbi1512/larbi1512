@@ -18,7 +18,7 @@
 ### 🌊 &nbsp;currently
 
 <!-- - 🎓 **PhD student at [EURECOM](https://www.eurecom.fr/)** — designing compute interconnection solutions for **6G networks** -->
-- 🩺 **AI engineer at PrevAI Health** — LLM agents, prompt engineering & product design for *Saelia*, a heart-health companion
+- 🩺 **AI engineer at PrevAI Health** — AI Engineer (Agentic AI) & product design for *Saelia*, a heart-health companion
 - 📄 **Recent paper:** *An Agentic AI Framework for Cloud-Native 5G Core Orchestration* — accepted at **CNSM 2026**
 - 🧠 Also hacking on **Arabic NLP** and **multi-agent LLM planning**
 - ☕ Fuelled by coffee, curiosity, and clean Figma files
@@ -78,5 +78,5 @@
 <br/>
 <img src="https://komarev.com/ghpvc/?username=larbi1512&style=flat-square&color=7AA2F7&label=visitors" alt="Profile views" />
 <br/>
-<sub><i>thanks for dropping by — grab a coffee, look around, say hi ✌️</i></sub>
+<sub><i>thanks for dropping by ✌️</i></sub>
 </div>
