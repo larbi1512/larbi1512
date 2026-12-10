@@ -17,7 +17,7 @@
 
 ### 🌊 &nbsp;currently
 
-<!-- - 🎓 **PhD student at [EURECOM](https://www.eurecom.fr/)** — designing compute interconnection solutions for **6G networks** -->
+- 🎓 **PhD student** <!-- at [EURECOM](https://www.eurecom.fr/)** — designing compute interconnection solutions for **6G networks** -->
 - 🩺 **AI engineer at PrevAI Health** — AI Engineer (Agentic AI) & product design for *Saelia*, a heart-health companion
 - 📄 **Recent paper:** *An Agentic AI Framework for Cloud-Native 5G Core Orchestration* — accepted at **CNSM 2026**
 - 🧠 Also hacking on **Arabic NLP** and **multi-agent LLM planning**
