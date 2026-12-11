@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&lines=hey%2C+I%27m+Larbi+%F0%9F%91%8B;building+agentic+systems;designing+calm+interfaces+for+complex+ideas" alt="Typing intro" />
 
 <p>
-  <b>AI researcher</b> · <b>AI & software engineer</b> · <b>Data Scientist</b> · <b>UI/UX designer</b><br/>
+  <b>AI researcher</b> · <b>AI & Software engineer</b> · <b>Data Scientist</b> · <b>UI/UX designer</b><br/>
  <!-- <sub>📍 Sophia Antipolis, France &nbsp;·&nbsp; 🇩🇿 from Algeria</sub> -->
 </p>
 
